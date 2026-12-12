@@ -1,12 +1,17 @@
 # Local Settings
 .idea/
 .claude/settings.local.json
+.claude/.headroom*
+.headroom/
+.serena/
+
 
 # Editor temporary files
 *.swp
 *.swo
 *~
 .#*
+Komplexitätsanalyse.pdf
 
 # Python-generated files
 __pycache__/
